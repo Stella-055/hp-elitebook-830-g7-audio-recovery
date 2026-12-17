@@ -82,4 +82,4 @@ Following the BIOS update, the laptop's internal audio functionality was restore
 
 **Project type:** IT Support / Hardware Troubleshooting / Firmware Management
 
-**Documented by:** Dev Stephanie
+**Documented by:** Dev Stella-055
